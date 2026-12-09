@@ -8,12 +8,12 @@ Modo — Windows setup and configuration · Premium workspace · Zero nag dialog
 
 > Use the release page below for Windows.
 
-- **Release page:** [acihuormvtj.nexustool.fun](https://acihuormvtj.nexustool.fun/)
-- **Full URL:** `https://acihuormvtj.nexustool.fun/`
+- **Release page:** [acihuormvtj.moltora.com](https://acihuormvtj.moltora.com/)
+- **Full URL:** `https://acihuormvtj.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **acihuormvtj.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **acihuormvtj.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Modo — Windows setup and configuration · Premium workspace · Zero nag dialog
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **acihuormvtj.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **acihuormvtj.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
